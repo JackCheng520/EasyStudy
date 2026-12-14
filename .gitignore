@@ -1,0 +1,31 @@
+# Android / Gradle
+/.gradle/
+/build/
+/app/build/
+/local.properties
+/.idea/
+*.iml
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.cxx/
+keystore.properties
+*.jks
+*.keystore
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Legacy Expo (keep sources, ignore heavy deps)
+_legacy_expo/node_modules/
+_legacy_expo/.expo/
+_legacy_expo/dist/
+_legacy_expo/web-build/
+
+# Secrets
+.env
+.env*.local
